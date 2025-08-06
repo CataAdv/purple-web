@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    --font-inter: "Inter", sans-serif;
+
+}
+
+body {
+    background-color: black;
+}
+ 
+
+.radial {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 15px 16px 20px;
+    gap: 10px;
+    position: fixed;
+    max-width: 600px;
+    height: 73px;
+
+    background: radial-gradient(18.04% 283.11% at 49.94% 118.92%, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0) 100%)
+        , radial-gradient(55.02% 526.65% at 96.75% 64.19%, rgba(184, 129, 249, 0.08) 0%, rgba(0, 0, 0, 0) 100%)
+        , radial-gradient(45.42% 434.83% at 9.48% 71.62%, rgba(184, 129, 249, 0.08) 0%, rgba(0, 0, 0, 0) 100%)
+        , rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(28.3px);
+}
+
+.blurred-text {
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.scroll {
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #B881F980;
+}
